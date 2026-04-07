@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Portfolio</title>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="style.css"/>
+  <style>
+    .project-img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+      border-radius: inherit;
+      transition: transform 0.4s ease;
+    }
+    .project-card:hover .project-img {
+      transform: scale(1.05);
+    }
+    .project-card {
+      overflow: hidden;
+      position: relative;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- NAV -->
+  <nav>
+    <a href="#">Home</a>
+    <a href="#">About</a>
+    <a href="#">Works</a>
+    <a href="#">Contact</a>
+  </nav>
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="hero-avatar">
+      <svg viewBox="0 0 60 60" fill="none" xmlns="gel.jpg">
+        <circle cx="30" cy="20" r="12" fill="rgba(255,255,255,0.7)"/>
+        <ellipse cx="30" cy="50" rx="18" ry="12" fill="rgba(255,255,255,0.7)"/>
+      </svg>
+    </div>
+    <h1>I'm Angelica Soltones</h1>
+    <p class="tagline">UI / UX Researcher </p>
+    <div class="social-icons">
+      <a href="#" title="Facebook">f</a>
+      <a href="#" title="Twitter">t</a>
+      <a href="#" title="LinkedIn">in</a>
+      <a href="#" title="GitHub">gh</a>
+    </div>
+    <p class="bio">
+      A passionate designer and developer crafting beautiful, functional digital experiences.
+      I blend creativity with clean code to bring ideas to life — one pixel at a time.
+    </p>
+  </section>
+
+  <div class="divider"></div>
+
+
+  <section class="about-section">
+    <div class="text-col">
+      <h2>About Me</h2>
+      <p>
+        Hello! I'm a self-taught UI/UX researcher based in the Philippines.
+        I love building responsive, accessible interfaces that delight users. My toolkit includes
+        HTML5, CSS3, JavaScript, and various modern frameworks. When I'm not designing, you'll
+        find me exploring new creative tools and leveling up my skills.
+      </p>
+    </div>
+    <div class="about-avatar-wrap">
+      <div class="about-avatar">
+        <svg viewBox="0 0 60 60" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <circle cx="30" cy="20" r="12" fill="rgba(255,255,255,0.7)"/>
+          <ellipse cx="30" cy="50" rx="18" ry="12" fill="rgba(255,255,255,0.7)"/>
+        </svg>
+      </div>
+      <span class="name-tag">Angelica Soltones<br/>Researcher</span>
+      <a href="#" class="cta-btn">Contact Me</a>
+    </div>
+  </section>
+
+  <div class="divider"></div>
+
+  <!-- PROJECTS -->
+  <p class="section-label">My Works</p>
+  <section class="projects">
+
+    <!-- Main featured project -->
+    <div class="project-card">
+      <img src="doc.png" alt="DocClock Time-Tracking Web App" class="project-img"/>
+      <div class="overlay"><span>DocClock Time-Tracking Web App</span></div>
+    </div>
+
+    <!-- Two small cards row -->
+    <div class="project-row">
+      <div class="project-card">
+        <img src="don.png" alt="Music Player" class="project-img"/>
+        <div class="overlay"><span>Music Player</span></div>
+      </div>
+      <div class="project-card">
+        <img src="cap.png" alt="Add to Cart" class="project-img"/>
+        <div class="overlay"><span>Add to Cart</span></div>
+      </div>
+    </div>
+
+    <div class="project-card">
+      <img src="periodt.png"" alt="Periodt Web App" class="project-img"/>
+      <div class="overlay"><span>Periodt Web App</span></div>
+    </div>
+
+  </section>
+
+  <div class="divider"></div>
+
+  <!-- SKILLS -->
+  <p class="section-label">Tech Stack</p>
+  <section class="skills-section">
+    <div class="skills-grid">
+
+      <div class="skill-badge">
+        <div class="skill-icon html5">
+          <svg viewBox="0 0 24 24" width="28" height="28" fill="white" xmlns="http://www.w3.org/2000/svg">
+            <path d="M1.5 0h21l-1.91 21.563L11.977 24l-8.565-2.438L1.5 0zm7.031 9.75l-.232-2.718 10.059.003.23-2.622L5.412 4.41l.698 8.01h9.126l-.326 3.426-2.91.804-2.955-.81-.188-2.11H6.248l.33 4.171L12 19.351l5.379-1.443.744-8.157H8.531z"/>
+          </svg>
+        </div>
+        <span class="skill-name">HTML5</span>
+      </div>
+
+      <div class="skill-badge">
+        <div class="skill-icon js">
+          <svg viewBox="0 0 24 24" width="28" height="28" xmlns="http://www.w3.org/2000/svg">
+            <path d="M0 0h24v24H0V0zm22.034 18.276c-.175-1.095-.888-2.015-3.003-2.873-.736-.345-1.554-.585-1.797-1.14-.091-.33-.105-.51-.046-.705.15-.646.915-.84 1.515-.66.39.12.75.42.976.9 1.034-.676 1.034-.676 1.755-1.125-.27-.42-.404-.601-.586-.78-.63-.705-1.469-1.065-2.834-1.034l-.705.089c-.676.165-1.32.525-1.71 1.005-1.14 1.291-.811 3.541.569 4.471 1.365 1.02 3.361 1.244 3.616 2.205.24 1.17-.87 1.545-1.966 1.41-.811-.18-1.26-.586-1.755-1.336l-1.83 1.051c.21.48.45.689.81 1.109 1.74 1.756 6.09 1.666 6.871-1.004.029-.09.24-.705.074-1.65l.046.067zm-8.983-7.245h-2.248c0 1.938-.009 3.864-.009 5.805 0 1.232.063 2.363-.138 2.711-.33.689-1.18.601-1.566.48-.396-.196-.597-.466-.83-.855-.063-.105-.11-.196-.127-.196l-1.825 1.125c.305.63.75 1.172 1.324 1.517.855.51 2.004.675 3.207.405.783-.226 1.458-.691 1.811-1.411.51-.93.402-2.07.397-3.346.012-2.054 0-4.109 0-6.179l.004-.056z"/>
+          </svg>
+        </div>
+        <span class="skill-name">JavaScript</span>
+      </div>
+
+      <div class="skill-badge">
+        <div class="skill-icon css3">
+          <svg viewBox="0 0 24 24" width="28" height="28" fill="white" xmlns="http://www.w3.org/2000/svg">
+            <path d="M1.5 0h21l-1.91 21.563L11.977 24l-8.564-2.438L1.5 0zm17.09 4.413L5.41 4.41l.213 2.622 10.125.002-.255 2.716h-6.64l.24 2.573h6.182l-.366 3.523-2.91.804-2.956-.81-.188-2.11h-2.61l.29 3.855L12 19.288l5.373-1.53L18.59 4.414z"/>
+          </svg>
+        </div>
+        <span class="skill-name">CSS3</span>
+      </div>
+
+    </div>
+  </section>
+
+  <footer>
+    &copy; 2026 Angelica Soltones &mdash; All rights reserved
+  </footer>
+
+</body>
+</html>
